@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>数学に関する人物図鑑 — Mathesis</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500&display=swap');
+    :root{--bg-deep:#1B3A6B;--bg-mid:#2C5282;--cream:#F5F0E0;--cream-dark:#EDE6CE;--green:#8BBF4D;--green-dark:#6A9A30;--text-dark:#1A2A1A;--text-muted:#4A5568}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg-deep);font-family:'Noto Sans JP',sans-serif;color:var(--cream);min-height:100vh}
+    nav{background:var(--bg-mid);border-bottom:2px solid var(--green);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:60px;position:sticky;top:0;z-index:100}
+    .nav-logo{font-family:'Noto Serif JP',serif;font-size:1.3rem;font-weight:700;color:var(--cream);text-decoration:none;letter-spacing:.05em}
+    .nav-logo span{color:var(--green)}
+    .nav-links{display:flex;gap:2rem;list-style:none}
+    .nav-links a{color:var(--cream);text-decoration:none;font-size:.9rem;letter-spacing:.05em;padding-bottom:2px;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+    .nav-links a:hover,.nav-links a.active{color:var(--green);border-bottom-color:var(--green)}
+    .page-header{padding:3rem 2rem 1.5rem;text-align:center}
+    .page-eyebrow{font-size:.75rem;letter-spacing:.3em;color:var(--green);text-transform:uppercase;margin-bottom:.6rem}
+    .page-title{font-family:'Noto Serif JP',serif;font-size:1.8rem;font-weight:700;margin-bottom:.5rem}
+    .page-desc{font-size:.88rem;color:rgba(245,240,224,.6)}
+    .main{max-width:760px;margin:1.5rem auto;padding:0 2rem 4rem}
+    .person{background:var(--cream);color:var(--text-dark);border-radius:10px;padding:1.5rem 1.8rem;margin-bottom:1.1rem}
+    .person-name{font-family:'Noto Serif JP',serif;font-size:1.2rem;font-weight:700;color:var(--bg-deep);margin-bottom:.6rem}
+    .person-name small{font-family:'Georgia',serif;font-size:.8rem;font-weight:400;color:var(--text-muted);margin-left:.6rem}
+    .meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.8rem}
+    .chip{font-size:.75rem;background:rgba(27,58,107,.09);color:var(--bg-mid);padding:.2rem .7rem;border-radius:20px;font-weight:500}
+    .chip b{color:var(--green-dark);margin-right:.35rem;font-size:.68rem;letter-spacing:.1em}
+    .person-body{font-size:.9rem;color:var(--text-muted);line-height:1.85}
+    .back{display:inline-block;margin-top:1rem;color:var(--green);text-decoration:none;font-size:.85rem;border:1px solid rgba(139,191,77,.4);padding:.4rem 1.1rem;border-radius:20px}
+    .back:hover{background:rgba(139,191,77,.12)}
+    footer{text-align:center;padding:2rem;font-size:.78rem;color:rgba(245,240,224,.35);border-top:1px solid rgba(255,255,255,.08);letter-spacing:.05em}
+    @media(max-width:600px){.nav-links{gap:1rem}.nav-links a{font-size:.8rem}.person{padding:1.2rem}}
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="nav-logo" href="index.html">Math<span>esis</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="column.html" class="active">Column</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-header">
+    <p class="page-eyebrow">Report 1</p>
+    <h1 class="page-title">数学に関する人物図鑑</h1>
+    <p class="page-desc">数学の歴史を動かした人たち。生没年は諸説あるものを含みます。</p>
+  </div>
+
+  <main class="main">
+
+    <div class="person">
+      <div class="person-name">ピタゴラス<small>Pythagoras</small></div>
+      <div class="meta">
+        <span class="chip"><b>生没</b>紀元前570頃〜前495頃</span>
+        <span class="chip"><b>国</b>古代ギリシャ</span>
+      </div>
+      <p class="person-body">「万物は数である」と考えた哲学者・数学者。三平方の定理（ピタゴラスの定理）で知られ、教団を作って数の神秘を探究しました。</p>
+    </div>
+
+    <div class="person">
+      <div class="person-name">ユークリッド<small>Euclid</small></div>
+      <div class="meta">
+        <span class="chip"><b>生没</b>不詳（紀元前300年頃に活躍）</span>
+        <span class="chip"><b>国</b>古代ギリシャ</span>
+      </div>
+      <p class="person-body">『原論』を著し、定義と公理から定理を積み上げる証明の形式を確立しました。幾何学の教科書として2000年以上読み継がれています。</p>
+    </div>
+
+    <div class="person">
+      <div class="person-name">アルキメデス<small>Archimedes</small></div>
+      <div class="meta">
+        <span class="chip"><b>生没</b>紀元前287頃〜前212</span>
+        <span class="chip"><b>国</b>古代ギリシャ（シラクサ）</span>
+      </div>
+      <p class="person-body">円周率の精密な近似や、球の体積・表面積の求め方を示しました。積分の先駆けとなる考え方を持ち、てこの原理や浮力の研究でも有名です。</p>
+    </div>
+
+    <div class="person">
+      <div class="person-name">関 孝和<small>Seki Takakazu</small></div>
+      <div class="meta">
+        <span class="chip"><b>生没</b>1640頃〜1708</span>
+        <span class="chip"><b>国</b>日本</span>
+      </div>
+      <p class="person-body">江戸時代の和算家で、「算聖」と呼ばれます。行列式に通じる考え方や、筆算による代数の記法を発展させました。</p>
+    </div>
+
+    <div class="person">
+      <div class="person-name">フェルマー<small>Pierre de Fermat</small></div>
+      <div class="meta">
+        <span class="chip"><b>生没</b>1601〜1665</span>
+        <span class="chip"><b>国</b>フランス</span>
+      </div>
+      <p class="person-body">本職は法律家でありながら、数論で多くの業績を残しました。余白に書き残した「フェルマーの最終定理」は、約350年後の1995年にワイルズが証明しました。</p>
+    </div>
+
+    <div class="person">
+      <div class="person-name">オイラー<small>Leonhard Euler</small></div>
+      <div class="meta">
+        <span class="chip"><b>生没</b>1707〜1783</span>
+        <span class="chip"><b>国</b>スイス</span>
+      </div>
+      <p class="person-body">史上最も多作な数学者の一人。解析学、数論、グラフ理論など幅広く活躍し、e・π・iをつなぐオイラーの等式や、f(x)などの記法も広めました。</p>
+    </div>
+
+    <div class="person">
+      <div class="person-name">ガウス<small>Carl Friedrich Gauss</small></div>
+      <div class="meta">
+        <span class="chip"><b>生没</b>1777〜1855</span>
+        <span class="chip"><b>国</b>ドイツ</span>
+      </div>
+      <p class="person-body">「数学の王子」と呼ばれた天才。正17角形の作図、整数論の体系化、最小二乗法など、数学から天文学まで大きな足跡を残しました。</p>
+    </div>
+
+    <div class="person">
+      <div class="person-name">ガロア<small>Évariste Galois</small></div>
+      <div class="meta">
+        <span class="chip"><b>生没</b>1811〜1832</span>
+        <span class="chip"><b>国</b>フランス</span>
+      </div>
+      <p class="person-body">5次以上の方程式に解の公式が存在しない理由を、群の考え方で説明しました。20歳で決闘により亡くなり、業績は死後に評価されました。</p>
+    </div>
+
+    <div class="person">
+      <div class="person-name">ラマヌジャン<small>Srinivasa Ramanujan</small></div>
+      <div class="meta">
+        <span class="chip"><b>生没</b>1887〜1920</span>
+        <span class="chip"><b>国</b>インド</span>
+      </div>
+      <p class="person-body">ほぼ独学で数学を身につけ、無限級数や分割数などに驚くべき公式を数多く発見しました。ハーディに見出されてケンブリッジで研究しました。</p>
+    </div>
+
+    <a class="back" href="column.html">← コラムに戻る</a>
+  </main>
+
+  <footer>&copy; 2025 Mathesis &nbsp;|&nbsp; Mathematics Study Journal</footer>
+</body>
+</html>
