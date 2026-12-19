@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>未解決問題一覧メモ — Mathesis</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500&display=swap');
+    :root{--bg-deep:#1B3A6B;--bg-mid:#2C5282;--cream:#F5F0E0;--cream-dark:#EDE6CE;--green:#8BBF4D;--green-dark:#6A9A30;--text-dark:#1A2A1A;--text-muted:#4A5568}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg-deep);font-family:'Noto Sans JP',sans-serif;color:var(--cream);min-height:100vh}
+    nav{background:var(--bg-mid);border-bottom:2px solid var(--green);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:60px;position:sticky;top:0;z-index:100}
+    .nav-logo{font-family:'Noto Serif JP',serif;font-size:1.3rem;font-weight:700;color:var(--cream);text-decoration:none;letter-spacing:.05em}
+    .nav-logo span{color:var(--green)}
+    .nav-links{display:flex;gap:2rem;list-style:none}
+    .nav-links a{color:var(--cream);text-decoration:none;font-size:.9rem;letter-spacing:.05em;padding-bottom:2px;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+    .nav-links a:hover,.nav-links a.active{color:var(--green);border-bottom-color:var(--green)}
+    .page-header{padding:3rem 2rem 1.5rem;text-align:center}
+    .page-eyebrow{font-size:.75rem;letter-spacing:.3em;color:var(--green);text-transform:uppercase;margin-bottom:.6rem}
+    .page-title{font-family:'Noto Serif JP',serif;font-size:1.8rem;font-weight:700;margin-bottom:.5rem}
+    .page-desc{font-size:.88rem;color:rgba(245,240,224,.6)}
+    .main{max-width:760px;margin:1.5rem auto;padding:0 2rem 4rem}
+    .item{background:var(--cream);color:var(--text-dark);border-radius:10px;padding:1.5rem 1.8rem;margin-bottom:1.1rem}
+    .item-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:.7rem}
+    .item-name{font-family:'Noto Serif JP',serif;font-size:1.15rem;font-weight:700;color:var(--bg-deep)}
+    .genre{font-size:.72rem;letter-spacing:.1em;background:var(--bg-deep);color:var(--green);padding:.2rem .8rem;border-radius:20px;font-weight:700;white-space:nowrap}
+    .item-body{font-size:.9rem;color:var(--text-muted);line-height:1.85}
+    .note{font-size:.78rem;color:rgba(245,240,224,.5);line-height:1.7;margin:1.5rem 0 .5rem}
+    .back{display:inline-block;margin-top:1rem;color:var(--green);text-decoration:none;font-size:.85rem;border:1px solid rgba(139,191,77,.4);padding:.4rem 1.1rem;border-radius:20px}
+    .back:hover{background:rgba(139,191,77,.12)}
+    footer{text-align:center;padding:2rem;font-size:.78rem;color:rgba(245,240,224,.35);border-top:1px solid rgba(255,255,255,.08);letter-spacing:.05em}
+    @media(max-width:600px){.nav-links{gap:1rem}.nav-links a{font-size:.8rem}.item{padding:1.2rem}}
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="nav-logo" href="index.html">Math<span>esis</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="column.html" class="active">Column</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-header">
+    <p class="page-eyebrow">Report 2</p>
+    <h1 class="page-title">未解決問題一覧メモ</h1>
+    <p class="page-desc">いまも解かれていない、数学の有名な難問たち。</p>
+  </div>
+
+  <main class="main">
+
+    <div class="item">
+      <div class="item-head">
+        <div class="item-name">リーマン予想</div>
+        <span class="genre">解析的整数論</span>
+      </div>
+      <p class="item-body">ゼータ関数の「自明でない零点」の実部は、すべて1/2であるという予想。素数の分布と深く結びついており、クレイ数学研究所のミレニアム懸賞問題の一つです。</p>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <div class="item-name">P対NP問題</div>
+        <span class="genre">計算複雑性理論</span>
+      </div>
+      <p class="item-body">答えを確かめるのが速い問題は、答えを見つけるのも速いのか、という問い。暗号や最適化にも関わる、情報科学の最大の難問で、ミレニアム懸賞問題の一つです。</p>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <div class="item-name">ゴールドバッハ予想</div>
+        <span class="genre">整数論</span>
+      </div>
+      <p class="item-body">2より大きいすべての偶数は、2つの素数の和で表せるという予想。コンピュータで非常に大きな数まで確かめられていますが、証明はまだありません。</p>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <div class="item-name">双子素数予想</div>
+        <span class="genre">整数論</span>
+      </div>
+      <p class="item-body">3と5、11と13のように、差が2である素数の組は無限に存在するという予想。近年、差が一定以下の素数の組が無限にあることは示されましたが、2そのものはまだ未解決です。</p>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <div class="item-name">コラッツ予想</div>
+        <span class="genre">整数論・力学系</span>
+      </div>
+      <p class="item-body">偶数なら2で割り、奇数なら3倍して1を足す。この操作を繰り返すと、どんな自然数もやがて1になるという予想。ルールは小学生でもわかるのに、誰も証明できていません。</p>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <div class="item-name">ナビエ–ストークス方程式の解の存在と滑らかさ</div>
+        <span class="genre">偏微分方程式</span>
+      </div>
+      <p class="item-body">水や空気の流れを記述する方程式について、3次元で解が常に存在し、滑らかであり続けるかを問う問題。ミレニアム懸賞問題の一つです。</p>
+    </div>
+
+    <div class="item">
+      <div class="item-head">
+        <div class="item-name">ホッジ予想</div>
+        <span class="genre">代数幾何学</span>
+      </div>
+      <p class="item-body">ある種の幾何学的な形の性質を、代数的な図形の組み合わせで表せるかを問う予想。ミレニアム懸賞問題の一つで、専門性の高い難問です。</p>
+    </div>
+
+    <p class="note">※ 未解決かどうかは、解決が発表されると変わります。載せる前に最新の状況を確認してください。ミレニアム懸賞問題のうち、ポアンカレ予想だけはペレルマンにより解決済みです。</p>
+
+    <a class="back" href="column.html">← コラムに戻る</a>
+  </main>
+
+  <footer>&copy; 2025 Mathesis &nbsp;|&nbsp; Mathematics Study Journal</footer>
+</body>
+</html>
