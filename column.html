@@ -258,6 +258,61 @@
       cursor: default;
     }
 
+    /* ── REPORT LINK BOX ── */
+    .report-box {
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+      background: var(--bg-mid);
+      border: 1px solid rgba(139,191,77,0.4);
+      border-radius: 12px;
+      padding: 1.4rem 1.8rem;
+      text-decoration: none;
+      color: var(--cream);
+      margin-bottom: 1.2rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .report-box:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 28px rgba(0,0,0,0.3);
+    }
+    .report-icon {
+      font-family: 'Georgia', serif;
+      font-size: 2.4rem;
+      color: var(--green);
+      flex-shrink: 0;
+      line-height: 1;
+    }
+    .report-text {}
+    .report-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--green);
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+    }
+    .report-title {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--cream);
+      margin-bottom: 0.3rem;
+    }
+    .report-desc {
+      font-size: 0.82rem;
+      color: rgba(245,240,224,0.65);
+      line-height: 1.6;
+    }
+    .report-arrow {
+      margin-left: auto;
+      font-size: 1.4rem;
+      color: var(--green);
+      flex-shrink: 0;
+      transition: transform 0.2s;
+    }
+    .report-box:hover .report-arrow { transform: translateX(4px); }
+
     /* ── FOOTER ── */
     footer {
       text-align: center;
@@ -409,6 +464,29 @@
         </div>
 
       </div>
+
+      <!-- report1 リンクボックス -->
+      <div class="section-label">Special Page</div>
+      <a class="report-box" href="report1.html">
+        <div class="report-icon">∑</div>
+        <div class="report-text">
+          <div class="report-label">Report</div>
+          <div class="report-title">数学に関する人物図鑑</div>
+          <div class="report-desc">数学の歴史を動かした人物たちを紹介する特集ページ。</div>
+        </div>
+        <div class="report-arrow">›</div>
+      </a>
+
+      <a class="report-box" href="report2.html">
+        <div class="report-icon">?</div>
+        <div class="report-text">
+          <div class="report-label">Report</div>
+          <div class="report-title">未解決問題一覧メモ</div>
+          <div class="report-desc">リーマン予想など、いまも解かれていない数学の難問をまとめたメモ。</div>
+        </div>
+        <div class="report-arrow">›</div>
+      </a>
+
     </div>
 
   </main>
